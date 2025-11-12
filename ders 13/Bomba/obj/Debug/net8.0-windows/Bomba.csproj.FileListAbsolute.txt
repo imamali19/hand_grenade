@@ -1,0 +1,35 @@
+C:\Users\mikoq\source\repos\Bomba\bin\Debug\net8.0-windows\Bomba.exe
+C:\Users\mikoq\source\repos\Bomba\bin\Debug\net8.0-windows\Bomba.deps.json
+C:\Users\mikoq\source\repos\Bomba\bin\Debug\net8.0-windows\Bomba.runtimeconfig.json
+C:\Users\mikoq\source\repos\Bomba\bin\Debug\net8.0-windows\Bomba.dll
+C:\Users\mikoq\source\repos\Bomba\bin\Debug\net8.0-windows\Bomba.pdb
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\Bomba.Form1.resources
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\Bomba.Properties.Resources.resources
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\Bomba.csproj.GenerateResource.cache
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\Bomba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\Bomba.AssemblyInfoInputs.cache
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\Bomba.AssemblyInfo.cs
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\Bomba.csproj.CoreCompileInputs.cache
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\Bomba.dll
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\refint\Bomba.dll
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\Bomba.pdb
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\Bomba.genruntimeconfig.cache
+C:\Users\mikoq\source\repos\Bomba\obj\Debug\net8.0-windows\ref\Bomba.dll
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\bin\Debug\net8.0-windows\Bomba.exe
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\bin\Debug\net8.0-windows\Bomba.deps.json
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\bin\Debug\net8.0-windows\Bomba.runtimeconfig.json
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\bin\Debug\net8.0-windows\Bomba.dll
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\bin\Debug\net8.0-windows\Bomba.pdb
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\Bomba.Form1.resources
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\Bomba.Properties.Resources.resources
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\Bomba.csproj.GenerateResource.cache
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\Bomba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\Bomba.AssemblyInfoInputs.cache
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\Bomba.AssemblyInfo.cs
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\Bomba.csproj.CoreCompileInputs.cache
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\Bomba.sourcelink.json
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\Bomba.dll
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\refint\Bomba.dll
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\Bomba.pdb
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\Bomba.genruntimeconfig.cache
+C:\Users\husey\OneDrive\İş masası\ders 13\Bomba\obj\Debug\net8.0-windows\ref\Bomba.dll
